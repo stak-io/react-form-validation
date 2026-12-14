@@ -49,7 +49,7 @@ confirmPassword: "",
 return (
 <div className="page-container">
 <div className="form-card">
-<h1>Create Account</h1>
+<h1>Create Your Account</h1>
 <p className="subtitle">
 Fill in the details to register!
 </p>
